@@ -2,6 +2,7 @@ import { useEffect, useMemo } from "react";
 import { TitleHeader } from "../Title-Header/TitleHeader";
 import { Box, useTheme } from "@mui/material";
 import { Chrono } from "react-chrono";
+import "react-chrono/dist/style.css";
 import timeLine from "../../Content/Timeline.json";
 import { initializeAOS } from "../Animations/aos";
 
@@ -33,19 +34,38 @@ export const TimeLine = () => {
         data-aos="fade-in"
       >
         <TitleHeader title={"Time Line"} />
-        <Box sx={{ width: { xs: "100%", md: "70%" } }}>
+        <Box
+          sx={{
+            width: { xs: "95%", md: "80%" },
+            maxWidth: "1100px",
+            mx: "auto",
+            pb: 4,
+            "& [data-timeline-wrapper], & .timeline-main-wrapper": {
+              height: "auto !important",
+              maxHeight: "none !important",
+              overflow: "visible !important",
+            },
+          }}
+        >
           <Chrono
             items={timelineItems}
             mode="VERTICAL_ALTERNATING"
             useReadMore
             disableToolbar
+            scrollable={false}
+            cardHeight="auto"
+            timelineHeight="auto"
             enableBreakPoint
-            verticalBreakPoint={400}
+            verticalBreakPoint={600}
             theme={{
-              primary: "#7d5a50",
-              secondary: "#e5b299",
-              titleColor: theme.typography.subtitle1,
-              titleColorActive: "white",
+              primary: theme.palette.primary.main,
+              secondary: theme.palette.secondary.main,
+              cardBgColor: theme.palette.background.main,
+              cardTitleColor: theme.palette.text.primary,
+              cardSubtitleColor: theme.palette.text.secondary,
+              cardDetailsColor: theme.palette.text.primary,
+              titleColor: theme.palette.text.primary,
+              titleColorActive: theme.palette.primary.contrastText,
             }}
           />
         </Box>
