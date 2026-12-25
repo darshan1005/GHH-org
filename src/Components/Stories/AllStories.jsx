@@ -25,7 +25,7 @@ export const Stories = () => {
         >
           <Grid container spacing={2} data-aos="fade-up">
             {blogs.posts.map((blog) => (
-              <Grid item xs={12} sm={6} md={4} key={blog.id}>
+              <Grid size={{ xs: 12, sm: 6, md: 4 }} key={blog.id}>
                 <Box
                   sx={{
                     display: "flex",

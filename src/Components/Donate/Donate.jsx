@@ -48,7 +48,7 @@ export const Donate = () => {
 
       <Dialog
         open={open}
-        TransitionComponent={Transition}
+        slots={{ transition: Transition }}
         keepMounted
         onClose={handleClose}
         aria-describedby="alert-dialog-slide-description"
@@ -66,18 +66,16 @@ export const Donate = () => {
           }}
         >
           {/* Title */}
-          <Typography variant="h5" textAlign="center" fontWeight="bold">
+          <Typography variant="h5" fontWeight="bold" sx={{ textAlign: "center" }}>
             Donate using below UPI details
           </Typography>
 
-          <Box textAlign="center" display={"flex"} flexDirection="column">  
+          <Box sx={{ textAlign: "center", display: "flex", flexDirection: "column" }}>
             {upiDetails.map((detail) => (
               <Stack
                 key={detail.id}
-                display="flex"
-                flexDirection="row"
-                alignItems="center"
-                justifyContent="center"
+                direction="row"
+                sx={{ alignItems: "center", justifyContent: "center" }}
               >
                 <Typography variant="bodyL" sx={{ width: "max-content" }}>
                   {detail.name} : <strong>{detail.value}</strong>
@@ -97,7 +95,7 @@ export const Donate = () => {
                 </IconButton>
               </Stack>
             ))}
-            <Box display="flex" flexDirection="row" alignItems="center" justifyContent="center" mb={1}>
+            <Box sx={{ display: "flex", flexDirection: "row", alignItems: "center", justifyContent: "center", mb: 1 }}>
               <Typography variant="bodyS" sx={{ width: "max-content" }}>
                 <b>Banking name</b> : <strong>GRACE HELPING HANDS</strong>
               </Typography>
@@ -108,7 +106,7 @@ export const Donate = () => {
             <Typography sx={{ opacity: 0.5 }}>Click on the QR to Download</Typography>
           </Box>
 
-          <Box display="flex" justifyContent="center" mt={2}>
+          <Box sx={{ display: "flex", justifyContent: "center", mt: 2 }}>
             <Button
               variant="contained"
               color="primary"

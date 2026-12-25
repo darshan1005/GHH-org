@@ -114,7 +114,7 @@ export const TalkWithUs = () => {
 
       <Dialog
         open={open}
-        TransitionComponent={Transition}
+        slots={{ transition: Transition }}
         keepMounted
         onClose={handleClose}
         aria-describedby="alert-dialog-slide-description"
@@ -133,7 +133,7 @@ export const TalkWithUs = () => {
           }}
         >
           {/* Title */}
-          <Typography variant="h5" textAlign="center" fontWeight="bold">
+          <Typography variant="h5" fontWeight="bold" sx={{ textAlign: "center" }}>
             Talk with Us
           </Typography>
 
@@ -161,7 +161,7 @@ export const TalkWithUs = () => {
             rows={4}
           />
 
-          <Box display="flex" justifyContent="center" mt={2}>
+          <Box sx={{ display: "flex", justifyContent: "center", mt: 2 }}>
             <Button
               variant="contained"
               color="primary"

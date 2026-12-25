@@ -91,7 +91,7 @@ export const About = () => {
             justifyContent: "center",
           }}
         >
-          <Typography  sx={{ fontSize: { xs: "1.1rem", md: "1.3rem" } }} textAlign={"center"} fontWeight={600}>
+          <Typography sx={{ fontSize: { xs: "1.1rem", md: "1.3rem" }, textAlign: "center" }} fontWeight={600}>
             {aboutData.whyus}
           </Typography>
         </Box>
@@ -111,10 +111,10 @@ export const About = () => {
           <Typography
             variant="h6"
             fontWeight={600}
-            textAlign="center"
             sx={{
               fontSize: { xs: "1rem", sm: "1.2rem" },
               lineHeight: 1.3,
+              textAlign: "center",
             }}
           >
             {aboutData.donated}

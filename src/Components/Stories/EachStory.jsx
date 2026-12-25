@@ -18,8 +18,7 @@ export const SingelStory = () => {
   return (
     <Box
       style={{ padding: "20px" }}
-      sx={{ display: "flex" }}
-      flexDirection={"column"}
+      sx={{ display: "flex", flexDirection: "column" }}
       gap={2}
     >
       <TargetButton to={"/stories"} title={"Stories"} setWidth={true} />

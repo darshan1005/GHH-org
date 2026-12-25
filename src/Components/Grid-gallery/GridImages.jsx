@@ -11,10 +11,12 @@ export const GridImages = () => {
         <TitleHeader title={"Gallery"} />
         <Box sx={{ padding: "0 10px 10px" }}>
           <ImageGallery
-            imagesInfoArray={imagesArray.images}
+            imagesData={imagesArray.images.map((img, index) => ({
+              ...img,
+              id: img.id || index + 1,
+            }))}
             columnWidth={230}
             gapSize={14}
-            className="images"
           />
         </Box>
       </Box>

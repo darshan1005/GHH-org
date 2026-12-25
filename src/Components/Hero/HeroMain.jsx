@@ -95,8 +95,8 @@ export const Hero = () => {
                 education, have access to health.
               </Typography>
               <Typography
-                lineHeight={"1.2"}
                 sx={{
+                  lineHeight: "1.2",
                   textAlign: { xs: "center", md: "left" },
                   fontSize: { xs: ".8rem", sm: ".9rem", md: "1rem" },
                 }}

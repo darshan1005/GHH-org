@@ -17,12 +17,10 @@ export const Footer = () => {
         p: 1,
       }}
     >
-      <Grid container justifyContent="space-evenly" gap={2} display={"flex"}>
+      <Grid container gap={2} sx={{ display: "flex", justifyContent: "space-evenly" }}>
         {/* Logo Box */}
         <Grid
-          item
-          xs={12}
-          sm={4}
+          size={{ xs: 12, sm: 4 }}
           sx={{
             display: "flex",
             justifyContent: "center",
@@ -42,9 +40,7 @@ export const Footer = () => {
 
         {/* Contact Details */}
         <Grid
-          item
-          xs={12}
-          sm={4}
+          size={{ xs: 12, sm: 4 }}
           sx={{
             display: "flex",
             alignItems: "start",

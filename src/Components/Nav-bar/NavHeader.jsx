@@ -156,8 +156,7 @@ export const Nav = () => {
               {pages.map((page, index) => (
                 <MenuItem key={index} onClick={handleCloseNavMenu}>
                   <Typography
-                    textAlign="right"
-                    sx={{ display: "flex", gap: 2 }}
+                    sx={{ display: "flex", gap: 2, textAlign: "right" }}
                   >
                     <Link
                       to={page.href}
