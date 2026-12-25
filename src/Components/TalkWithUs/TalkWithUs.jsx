@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import PropTypes from "prop-types";
 import {
   Box,
   Button,
@@ -36,6 +37,15 @@ const FormInput = ({
     required
   />
 );
+
+FormInput.propTypes = {
+  label: PropTypes.string.isRequired,
+  value: PropTypes.string.isRequired,
+  onChange: PropTypes.func.isRequired,
+  type: PropTypes.string,
+  multiline: PropTypes.bool,
+  rows: PropTypes.number,
+};
 
 export const TalkWithUs = () => {
   const [open, setOpen] = useState(false);

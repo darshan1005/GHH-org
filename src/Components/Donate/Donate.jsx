@@ -10,7 +10,7 @@ import {
 } from "@mui/material";
 import TargetButton from "../TargetButton/TargetButton";
 import ContentCopyIcon from "@mui/icons-material/ContentCopy";
-import CheckCircleOutlineIcon from "@mui/icons-material/CheckCircleOutline";
+import CheckCircleOutlineIcon from "@mui/icons-material/CheckCircleOutlined";
 import DonateQR from "../../assets/Donate/Media.jpg";
 
 const Transition = React.forwardRef(function Transition(props, ref) {

@@ -1,6 +1,5 @@
 import { Box, Typography, Paper } from "@mui/material";
 import FavoriteIcon from "@mui/icons-material/Favorite";
-import TargetButton from "../TargetButton/TargetButton";
 import bannerData from "../../Content/Banner.json";
 
 export const Banner = () => {
